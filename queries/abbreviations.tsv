@@ -1,0 +1,268 @@
+term	expansion
+# hand-made abbreviation / synonym dictionary for query expansion
+# written from general clinical knowledge, WITHOUT opening queries/queries.tsv, queries/qrels.txt
+# or the pilot queries, so it is not tuned on the test queries.
+# one expansion per term, lowercase terms, expansions use icd-10-cm wording where possible
+# ---- cardio ----
+htn	hypertension
+chf	congestive heart failure
+hfref	systolic heart failure
+hfpef	diastolic heart failure
+mi	myocardial infarction
+ami	acute myocardial infarction
+stemi	st elevation myocardial infarction
+nstemi	non-st elevation myocardial infarction
+cad	coronary artery disease atherosclerotic heart disease
+afib	atrial fibrillation
+a fib	atrial fibrillation
+aflutter	atrial flutter
+svt	supraventricular tachycardia
+vtach	ventricular tachycardia
+vfib	ventricular fibrillation
+dvt	deep vein thrombosis embolism
+pe	pulmonary embolism
+aaa	abdominal aortic aneurysm
+pvd	peripheral vascular disease
+hld	hyperlipidemia
+tia	transient cerebral ischemic attack
+cva	cerebral infarction stroke
+hocm	hypertrophic obstructive cardiomyopathy
+sss	sick sinus syndrome
+lbbb	left bundle branch block
+rbbb	right bundle branch block
+palps	palpitations
+# ---- pulm ----
+copd	chronic obstructive pulmonary disease
+sob	shortness of breath dyspnea
+doe	dyspnea on exertion
+pna	pneumonia
+uri	acute upper respiratory infection
+osa	obstructive sleep apnea
+ards	acute respiratory distress syndrome
+ptx	pneumothorax
+tb	tuberculosis
+rsv	respiratory syncytial virus
+ild	interstitial lung disease
+ipf	idiopathic pulmonary fibrosis
+# ---- gi ----
+gerd	gastro-esophageal reflux disease
+gib	gastrointestinal hemorrhage
+ugib	upper gastrointestinal hemorrhage
+lgib	lower gastrointestinal hemorrhage
+ibs	irritable bowel syndrome
+ibd	inflammatory bowel disease
+uc	ulcerative colitis
+pud	peptic ulcer disease
+sbo	small bowel obstruction intestinal obstruction
+nafld	nonalcoholic fatty liver disease
+nash	nonalcoholic steatohepatitis
+hcv	hepatitis c
+hbv	hepatitis b
+brbpr	rectal bleeding hemorrhage of anus and rectum
+n v	nausea vomiting
+abd	abdominal
+cdiff	clostridium difficile enterocolitis
+c diff	clostridium difficile enterocolitis
+esld	end stage liver disease
+heartburn	gastro-esophageal reflux disease
+acid reflux	gastro-esophageal reflux disease
+stomach flu	gastroenteritis
+appy	appendicitis
+# ---- renal / gu ----
+aki	acute kidney failure
+arf	acute kidney failure
+ckd	chronic kidney disease
+esrd	end stage renal disease
+uti	urinary tract infection
+bph	benign prostatic hyperplasia
+pyelo	pyelonephritis
+nephrolithiasis	calculus of kidney
+kidney stone	calculus of kidney
+kidney stones	calculus of kidney
+sti	sexually transmitted infection
+cauti	catheter associated urinary tract infection
+bladder infection	cystitis
+ckd3	chronic kidney disease stage 3
+ckd4	chronic kidney disease stage 4
+ckd5	chronic kidney disease stage 5
+# ---- endocrine ----
+dm	diabetes mellitus
+t1dm	type 1 diabetes mellitus
+t2dm	type 2 diabetes mellitus
+dm1	type 1 diabetes mellitus
+dm2	type 2 diabetes mellitus
+iddm	type 1 diabetes mellitus
+niddm	type 2 diabetes mellitus
+dka	diabetic ketoacidosis
+hhs	hyperosmolar hyperglycemic state
+hypothyroid	hypothyroidism
+hyperthyroid	hyperthyroidism
+pcos	polycystic ovarian syndrome
+high blood sugar	hyperglycemia
+low blood sugar	hypoglycemia
+hypok	hypokalemia
+hyperk	hyperkalemia
+vit d	vitamin d deficiency
+# ---- neuro ----
+ich	intracranial hemorrhage
+sah	subarachnoid hemorrhage
+sdh	subdural hemorrhage
+tbi	traumatic brain injury intracranial injury
+loc	loss of consciousness
+sz	seizure
+als	amyotrophic lateral sclerosis
+ams	altered mental status
+cts	carpal tunnel syndrome
+rls	restless legs syndrome
+mini stroke	transient cerebral ischemic attack
+stroke	cerebral infarction
+passed out	syncope
+fainted	syncope
+blacked out	syncope loss of consciousness
+dizzy	dizziness
+# ---- psych ----
+mdd	major depressive disorder
+gad	generalized anxiety disorder
+ptsd	post-traumatic stress disorder
+ocd	obsessive-compulsive disorder
+adhd	attention-deficit hyperactivity disorder
+bpd	borderline personality disorder
+aud	alcohol use disorder alcohol dependence
+oud	opioid use disorder opioid dependence
+etoh	alcohol
+suicidal thoughts	suicidal ideations
+asd	autism spectrum disorder autistic disorder
+panic attacks	panic disorder
+# ---- msk / injury ----
+fx	fracture
+broken	fracture
+oa	osteoarthritis
+ra	rheumatoid arthritis
+lbp	low back pain
+djd	degenerative joint disease osteoarthritis
+ddd	degenerative disc disease
+acl	anterior cruciate ligament
+orif	open reduction internal fixation
+tkr	total knee replacement
+thr	total hip replacement
+sprained	sprain
+lac	laceration
+mva	motor vehicle accident
+mvc	motor vehicle collision
+gsw	gunshot wound
+dislocated	dislocation
+sle	systemic lupus erythematosus
+fibro	fibromyalgia
+init	initial encounter
+bruise	contusion
+bruised	contusion
+# ---- infectious disease ----
+hiv	human immunodeficiency virus
+flu	influenza
+covid	covid-19
+mrsa	methicillin resistant staphylococcus aureus
+mssa	methicillin susceptible staphylococcus aureus
+strep throat	streptococcal pharyngitis
+sore throat	pharyngitis
+hsv	herpes simplex
+vzv	varicella zoster
+shingles	zoster herpes zoster
+chickenpox	varicella
+ebv	epstein-barr virus mononucleosis
+yeast infection	candidiasis
+thrush	oral candidiasis
+cold sore	herpesviral vesicular dermatitis
+common cold	acute nasopharyngitis
+# ---- ob / gyn ----
+iup	intrauterine pregnancy
+gdm	gestational diabetes mellitus
+pih	gestational hypertension
+pprom	preterm premature rupture of membranes
+prom	premature rupture of membranes
+ptl	preterm labor
+ectopic	ectopic pregnancy
+pregnant	pregnancy
+1st tri	first trimester
+2nd tri	second trimester
+3rd tri	third trimester
+pph	postpartum hemorrhage
+pid	pelvic inflammatory disease
+aub	abnormal uterine bleeding
+bv	bacterial vaginosis
+miscarriage	spontaneous abortion
+morning sickness	vomiting of pregnancy
+c section	cesarean delivery
+# ---- derm ----
+eczema	atopic dermatitis eczema
+bcc	basal cell carcinoma
+scc	squamous cell carcinoma
+hives	urticaria
+bed sore	pressure ulcer
+bedsore	pressure ulcer
+pressure sore	pressure ulcer
+dfu	diabetic foot ulcer
+ingrown toenail	ingrowing nail
+athletes foot	tinea pedis
+ringworm	tinea dermatophytosis
+boil	cutaneous abscess furuncle
+# ---- eye ----
+pink eye	conjunctivitis
+pinkeye	conjunctivitis
+amd	age-related macular degeneration
+armd	age-related macular degeneration
+poag	primary open-angle glaucoma
+stye	hordeolum
+lazy eye	amblyopia
+# ---- ent ----
+aom	acute otitis media
+ome	otitis media with effusion
+ear infection	otitis media
+swimmers ear	otitis externa
+snhl	sensorineural hearing loss
+ringing in ears	tinnitus
+nosebleed	epistaxis
+sinus infection	sinusitis
+hay fever	allergic rhinitis
+bppv	benign paroxysmal vertigo
+# ---- lay -> clinical ----
+heart attack	myocardial infarction
+high blood pressure	hypertension
+low blood pressure	hypotension
+high cholesterol	hyperlipidemia
+irregular heartbeat	cardiac arrhythmia
+blood clot	thrombosis embolism
+short of breath	shortness of breath dyspnea
+throwing up	vomiting
+threw up	vomiting
+belly pain	abdominal pain
+stomach ache	abdominal pain
+burning when urinating	dysuria
+blood in urine	hematuria
+black stool	melena
+constipated	constipation
+runny nose	rhinorrhea
+lightheaded	dizziness
+itchy	pruritus
+water on the lungs	pulmonary edema
+enlarged prostate	benign prostatic hyperplasia
+collapsed lung	pneumothorax
+dog bite	bitten by dog
+# ---- laterality / general shorthand ----
+lt	left
+rt	right
+bilat	bilateral
+lle	left lower extremity leg
+rle	right lower extremity leg
+lue	left upper extremity arm
+rue	right upper extremity arm
+llq	left lower quadrant
+rlq	right lower quadrant
+luq	left upper quadrant
+ruq	right upper quadrant
+hx	history
+pmh	past medical history
+w/o	without
+exac	exacerbation
+s/p	status post
+c/o	complains of
+post op	postprocedural
