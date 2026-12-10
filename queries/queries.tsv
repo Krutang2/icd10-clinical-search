@@ -1,0 +1,121 @@
+qid	query	type	split
+q001	pt had a heart attack 2 days ago	lay	dev
+q002	HTN, well controlled on lisinopril	abbrev	test
+q003	sugar is high, on metformin, no complications	lay	dev
+q004	CHF exacerbation	abbrev	dev
+q005	COPD exac, increased sputum and wheezing	abbrev	test
+q006	NSTEMI, troponin elevated	abbrev	test
+q007	afib, rate controlled	abbrev	test
+q008	high cholesterol, started statin	lay	test
+q009	heartburn and acid reflux, no esophagitis on scope	lay	test
+q010	UTI, burning on urination	abbrev	test
+q011	stroke, CT confirms ischemic infarct	lay	test
+q012	kidney stone seen on CT	lay	dev
+q013	flu with cough and sore throat	lay	dev
+q014	strep throat, rapid strep positive	lay	dev
+q015	sinus infection x 5 days	lay	test
+q016	pink eye in both eyes	lay	test
+q017	low thyroid, on levothyroxine	lay	test
+q018	low blood count, unclear cause	lay	test
+q019	AKI, creatinine up from baseline	abbrev	test
+q020	appy, acute RLQ pain	abbrev	dev
+q021	feeling down most days, first episode of depression	paraphrase	test
+q022	OSA, uses CPAP nightly	abbrev	dev
+q023	BMI 42 due to overeating	paraphrase	dev
+q024	GERD	abbrev	test
+q025	right ear infection	neighbor	test
+q026	left knee osteoarthritis, primary	neighbor	test
+q027	cellulitis of the left lower leg	neighbor	test
+q028	fractured right hip, femoral neck, first visit	neighbor	test
+q029	migraine, not intractable	neighbor	test
+q030	passed out at home	lay	dev
+q031	T2DM, A1c 9.4, sugars running 250s, poorly controlled on metformin	abbrev	test
+q032	DVT L calf veins on duplex, started apixaban	abbrev	dev
+q033	PE on CTA, RV normal, no cor pulmonale, HD stable	abbrev	dev
+q034	BPH w/ LUTS, nocturia x3, weak stream, on tamsulosin	abbrev	dev
+q035	RA flare, MCP swelling both hands, on MTX	abbrev	test
+q036	OA bilat hips, worse w/ walking, uses cane	abbrev	test
+q037	SOB on exertion x 2 wks, no CP, sats 97% RA	abbrev	test
+q038	CAP, RLL infiltrate on CXR, febrile, started ceftriaxone + azithro	abbrev	test
+q039	HA x 3 days, band-like, prob TTH, no aura, neuro exam nl	abbrev	test
+q040	GAD, worries all day, on sertraline 50	abbrev	test
+q041	MDD, recurrent, moderate, PHQ-9 14	abbrev	dev
+q042	ADHD combined type, adult, on adderall XR	abbrev	test
+q043	PUD, EGD w/ gastric ulcer, no active bleed, NSAID use	abbrev	dev
+q044	IBS-D, cramping, loose stools after meals	abbrev	dev
+q045	CKD3b, baseline Cr 2.1, eGFR 38	abbrev	test
+q046	chronic HFrEF, EF 25%, on entresto + coreg	abbrev	test
+q047	TIA, L arm weakness resolved in 20 min, MRI neg	abbrev	test
+q048	AAA 4.2 cm on US, infrarenal, no rupture	abbrev	test
+q049	URI x 4 days, rhinorrhea, low grade temp, lungs clear	abbrev	test
+q050	SVT, HR 190, converted w/ adenosine in ED	abbrev	dev
+q051	pt says her sugar dropped, shaky and sweaty, not diabetic, glucose 52	lay	test
+q052	bladder infection, burning when peeing, no blood	lay	test
+q053	stomach bug, throwing up and diarrhea x 2 days, sick contacts at daycare	lay	test
+q054	nosebleed that wont stop, R nostril, 30 min	lay	dev
+q055	ringing in both ears for months, worse at night	lay	test
+q056	shingles, painful blistering rash L side of chest	lay	test
+q057	hives all over after eating shrimp, no throat swelling	lay	dev
+q058	room spinning when she rolls over in bed, lasts < 1 min	lay	test
+q059	cold sore on upper lip, tingling first	lay	test
+q060	athlete's foot, itchy peeling skin between toes	lay	dev
+q061	heart racing and skipping beats on and off x 1 wk	lay	test
+q062	chest cold, coughing up yellow phlegm x 1 wk, no fever	lay	test
+q063	toenail growing into the skin, R big toe, red and sore	lay	dev
+q064	can't fall asleep most nights, up til 3am	lay	test
+q065	belly button bulge when he coughs, pushes back in	lay	test
+q066	piles, bright red blood on tissue when wiping	lay	test
+q067	leaks urine when she coughs or sneezes	lay	test
+q068	Graves disease, tremor, weight loss, enlarged thyroid, not in crisis	paraphrase	dev
+q069	gallstones on ultrasound, right upper abdominal pain after fatty meals, no gallbladder inflammation	paraphrase	test
+q070	inflamed pancreas, lipase 900, epigastric pain going to the back	paraphrase	test
+q071	sigmoid diverticular inflammation on CT, no abscess or perforation, no bleeding	paraphrase	test
+q072	microcytic anemia, low ferritin, due to heavy menstrual bleeding	paraphrase	test
+q073	low bone density in osteoporotic range on DEXA, T-score -2.8, postmenopausal, no fractures	paraphrase	dev
+q074	vitamin D level 12, fatigue, starting supplement	paraphrase	dev
+q075	seizure disorder, well controlled on levetiracetam, last event a year ago	paraphrase	test
+q076	Parkinson disease, resting tremor and slow movements, no dyskinesia, started carbidopa-levodopa	paraphrase	dev
+q077	opioid use disorder, stable on buprenorphine	paraphrase	dev
+q078	raised eye pressure both eyes, optic nerves look healthy, no visual field loss	paraphrase	test
+q079	psoriasis plaques on elbows and knees, silvery scale	paraphrase	test
+q080	acne with comedones and pustules on face and upper back	paraphrase	test
+q081	allergic rhinitis triggered by pollen each spring, sneezing, itchy eyes	paraphrase	test
+q082	persistent asthma of moderate severity, well controlled on inhaled steroid	paraphrase	test
+q083	solitary thyroid nodule on ultrasound, TSH normal	paraphrase	test
+q084	febrile, blood cultures grow E. coli, meets sepsis criteria	paraphrase	test
+q085	pulmonary tuberculosis, sputum AFB smear positive, cavitary lesion	paraphrase	dev
+q086	chronic hepatitis C infection, detectable viral load, no cirrhosis	paraphrase	test
+q087	fatty infiltration of the liver on ultrasound, does not drink alcohol	paraphrase	test
+q088	constipation for weeks, hard stools, straining	paraphrase	test
+q089	microscopic blood in urine on routine urinalysis, no symptoms	paraphrase	dev
+q090	unintentional loss of 15 lb over 3 months, appetite okay	paraphrase	dev
+q091	temp 101.4 x 2 days, no source found on exam	paraphrase	test
+q092	nerve-type hearing loss in both ears on audiogram	paraphrase	test
+q093	chronic maxillary sinus inflammation > 12 wks, facial pressure	paraphrase	test
+q094	polycystic ovaries on ultrasound, irregular cycles, excess hair growth	paraphrase	dev
+q095	schizophrenia, paranoid type, persecutory delusions, on risperidone	paraphrase	test
+q096	closed fx L distal radius after FOOSH, initial visit	neighbor	test
+q097	f/u for R lateral malleolus fx, closed, healing as expected	neighbor	dev
+q098	R ankle sprain, inversion injury yesterday, first visit	neighbor	test
+q099	dog bite to L hand, puncture wounds, initial eval	neighbor	test
+q100	lac R index finger from kitchen knife, nail intact, first visit	neighbor	test
+q101	type 1 diabetic in DKA, alert, no coma	neighbor	test
+q102	type 2 diabetic, numbness and burning both feet, peripheral neuropathy	neighbor	test
+q103	diastolic HF, acute flare on top of chronic, BNP 900, legs swollen	neighbor	dev
+q104	STEMI in inferior leads, RCA occlusion on cath	neighbor	test
+q105	32 wks pregnant, gestational diabetes, diet controlled	neighbor	dev
+q106	34 wks pregnant, new high BP, no protein in urine, BP normal before pregnancy	neighbor	test
+q107	UTI at 20 wks gestation, dysuria, urine cx positive	neighbor	test
+q108	chronic L shoulder pain, no injury, full ROM	neighbor	dev
+q109	acute R medial meniscus tear, twisted knee playing soccer, first eval	neighbor	test
+q110	L ear fluid behind TM, acute serous OM, first episode	neighbor	test
+q111	cellulitis R forearm, red, warm, tender	neighbor	test
+q112	lobar pneumonia, sputum cx grows strep pneumo	neighbor	dev
+q113	chronic pancreatitis from years of heavy drinking	neighbor	test
+q114	acute cystitis, gross blood in urine, dysuria x 2 days	neighbor	dev
+q115	seen for stiffness from old L tibial shaft fx, healed, sequela visit	neighbor	test
+q116	nondisplaced fx L 5th metatarsal, initial visit, closed	neighbor	dev
+q117	migraine w/ visual aura, not responding to triptans, no status	neighbor	test
+q118	HTN w/ CKD stage 4, Cr 3.0	neighbor	dev
+q119	R clavicle fx, f/u visit, slow healing, closed	neighbor	dev
+q120	acute on chronic resp failure w/ hypoxia, COPD, on home O2	neighbor	dev
