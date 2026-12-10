@@ -1,0 +1,6 @@
+label	n	tfidf@1	tfidf@5	bm25_default@1	bm25_default@5	bm25@1	bm25@5	ql_default@1	ql_default@5	ql@1	ql@5	bm25_rm3@1	bm25_rm3@5	ql_rm3@1	ql_rm3@5	bm25_expand@1	bm25_expand@5	ql_expand@1	ql_expand@5	dense@1	dense@5	hybrid@1	hybrid@5	tfidf_enriched@1	tfidf_enriched@5	bm25_enriched@1	bm25_enriched@5	ql_enriched@1	ql_enriched@5	bm25_enriched_expand@1	bm25_enriched_expand@5	ql_enriched_expand@1	ql_enriched_expand@5	hybrid_enriched@1	hybrid_enriched@5
+abbrev_lay	17	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	7	2	6	5	9	2	6	0	1	2	4	2	5	1	6	2	7	4	8
+near_neighbor	3	0	0	0	1	0	1	0	1	0	1	0	1	0	1	0	1	0	1	2	3	2	2	0	1	1	1	1	1	0	1	0	1	1	3
+missing_detail	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+bad_label	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+all	20	0	0	0	1	0	1	0	1	0	1	0	1	0	1	2	8	2	7	7	12	4	8	0	2	3	5	3	6	1	7	2	8	5	11

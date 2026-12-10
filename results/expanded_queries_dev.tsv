@@ -1,0 +1,41 @@
+qid	query	expanded	matched
+q001	pt had a heart attack 2 days ago	pt had a heart attack 2 days ago myocardial infarction	heart attack
+q003	sugar is high, on metformin, no complications	sugar is high, on metformin, no complications	
+q004	CHF exacerbation	CHF exacerbation congestive heart failure	chf
+q012	kidney stone seen on CT	kidney stone seen on CT calculus of kidney	kidney stone
+q013	flu with cough and sore throat	flu with cough and sore throat influenza pharyngitis	flu; sore throat
+q014	strep throat, rapid strep positive	strep throat, rapid strep positive streptococcal pharyngitis	strep throat
+q020	appy, acute RLQ pain	appy, acute RLQ pain appendicitis right lower quadrant	appy; rlq
+q022	OSA, uses CPAP nightly	OSA, uses CPAP nightly obstructive sleep apnea	osa
+q023	BMI 42 due to overeating	BMI 42 due to overeating	
+q030	passed out at home	passed out at home syncope	passed out
+q032	DVT L calf veins on duplex, started apixaban	DVT L calf veins on duplex, started apixaban deep vein thrombosis embolism	dvt
+q033	PE on CTA, RV normal, no cor pulmonale, HD stable	PE on CTA, RV normal, no cor pulmonale, HD stable pulmonary embolism	pe
+q034	BPH w/ LUTS, nocturia x3, weak stream, on tamsulosin	BPH w/ LUTS, nocturia x3, weak stream, on tamsulosin benign prostatic hyperplasia	bph
+q041	MDD, recurrent, moderate, PHQ-9 14	MDD, recurrent, moderate, PHQ-9 14 major depressive disorder	mdd
+q043	PUD, EGD w/ gastric ulcer, no active bleed, NSAID use	PUD, EGD w/ gastric ulcer, no active bleed, NSAID use peptic ulcer disease	pud
+q044	IBS-D, cramping, loose stools after meals	IBS-D, cramping, loose stools after meals irritable bowel syndrome	ibs
+q050	SVT, HR 190, converted w/ adenosine in ED	SVT, HR 190, converted w/ adenosine in ED supraventricular tachycardia	svt
+q054	nosebleed that wont stop, R nostril, 30 min	nosebleed that wont stop, R nostril, 30 min epistaxis	nosebleed
+q057	hives all over after eating shrimp, no throat swelling	hives all over after eating shrimp, no throat swelling urticaria	hives
+q060	athlete's foot, itchy peeling skin between toes	athlete's foot, itchy peeling skin between toes pruritus	itchy
+q063	toenail growing into the skin, R big toe, red and sore	toenail growing into the skin, R big toe, red and sore	
+q068	Graves disease, tremor, weight loss, enlarged thyroid, not in crisis	Graves disease, tremor, weight loss, enlarged thyroid, not in crisis	
+q073	low bone density in osteoporotic range on DEXA, T-score -2.8, postmenopausal, no fractures	low bone density in osteoporotic range on DEXA, T-score -2.8, postmenopausal, no fractures	
+q074	vitamin D level 12, fatigue, starting supplement	vitamin D level 12, fatigue, starting supplement	
+q076	Parkinson disease, resting tremor and slow movements, no dyskinesia, started carbidopa-levodopa	Parkinson disease, resting tremor and slow movements, no dyskinesia, started carbidopa-levodopa	
+q077	opioid use disorder, stable on buprenorphine	opioid use disorder, stable on buprenorphine	
+q085	pulmonary tuberculosis, sputum AFB smear positive, cavitary lesion	pulmonary tuberculosis, sputum AFB smear positive, cavitary lesion	
+q089	microscopic blood in urine on routine urinalysis, no symptoms	microscopic blood in urine on routine urinalysis, no symptoms hematuria	blood in urine
+q090	unintentional loss of 15 lb over 3 months, appetite okay	unintentional loss of 15 lb over 3 months, appetite okay	
+q094	polycystic ovaries on ultrasound, irregular cycles, excess hair growth	polycystic ovaries on ultrasound, irregular cycles, excess hair growth	
+q097	f/u for R lateral malleolus fx, closed, healing as expected	f/u for R lateral malleolus fx, closed, healing as expected fracture	fx
+q103	diastolic HF, acute flare on top of chronic, BNP 900, legs swollen	diastolic HF, acute flare on top of chronic, BNP 900, legs swollen	
+q105	32 wks pregnant, gestational diabetes, diet controlled	32 wks pregnant, gestational diabetes, diet controlled pregnancy	pregnant
+q108	chronic L shoulder pain, no injury, full ROM	chronic L shoulder pain, no injury, full ROM	
+q112	lobar pneumonia, sputum cx grows strep pneumo	lobar pneumonia, sputum cx grows strep pneumo	
+q114	acute cystitis, gross blood in urine, dysuria x 2 days	acute cystitis, gross blood in urine, dysuria x 2 days hematuria	blood in urine
+q116	nondisplaced fx L 5th metatarsal, initial visit, closed	nondisplaced fx L 5th metatarsal, initial visit, closed fracture	fx
+q118	HTN w/ CKD stage 4, Cr 3.0	HTN w/ CKD stage 4, Cr 3.0 hypertension chronic kidney disease	htn; ckd
+q119	R clavicle fx, f/u visit, slow healing, closed	R clavicle fx, f/u visit, slow healing, closed fracture	fx
+q120	acute on chronic resp failure w/ hypoxia, COPD, on home O2	acute on chronic resp failure w/ hypoxia, COPD, on home O2 chronic obstructive pulmonary disease	copd

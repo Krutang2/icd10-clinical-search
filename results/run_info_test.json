@@ -1,0 +1,128 @@
+{
+  "split": "test",
+  "n_queries": 80,
+  "params": {
+    "tfidf": {},
+    "bm25_default": {
+      "k1": 0.9,
+      "b": 0.4
+    },
+    "bm25": {
+      "k1": 0.9,
+      "b": 1.0
+    },
+    "ql_default": {
+      "mu": 1000.0
+    },
+    "ql": {
+      "mu": 5.0
+    },
+    "bm25_rm3": {
+      "k1": 0.9,
+      "b": 1.0,
+      "fb_docs": 10,
+      "fb_terms": 5,
+      "original_query_weight": 0.7
+    },
+    "ql_rm3": {
+      "mu": 5.0,
+      "fb_docs": 5,
+      "fb_terms": 5,
+      "original_query_weight": 0.7
+    },
+    "bm25_expand": {
+      "k1": 0.9,
+      "b": 1.0
+    },
+    "ql_expand": {
+      "mu": 5.0
+    },
+    "dense": {
+      "model": "cambridgeltl/SapBERT-from-PubMedBERT-fulltext"
+    },
+    "hybrid": {
+      "fuse": [
+        "bm25",
+        "dense"
+      ],
+      "rrf_k": 60
+    },
+    "tfidf_enriched": {
+      "variant": "tabular"
+    },
+    "bm25_enriched": {
+      "variant": "full",
+      "k1": 0.3,
+      "b": 0.4
+    },
+    "ql_enriched": {
+      "variant": "full",
+      "mu": 25.0
+    },
+    "bm25_enriched_expand": {
+      "variant": "tabular",
+      "k1": 0.6,
+      "b": 1.0
+    },
+    "ql_enriched_expand": {
+      "variant": "tabular",
+      "mu": 5.0
+    },
+    "hybrid_enriched": {
+      "fuse": [
+        "bm25_enriched",
+        "dense"
+      ],
+      "rrf_k": 60
+    }
+  },
+  "methods": [
+    "tfidf",
+    "bm25_default",
+    "bm25",
+    "ql_default",
+    "ql",
+    "bm25_rm3",
+    "ql_rm3",
+    "bm25_expand",
+    "ql_expand",
+    "dense",
+    "hybrid",
+    "tfidf_enriched",
+    "bm25_enriched",
+    "ql_enriched",
+    "bm25_enriched_expand",
+    "ql_enriched_expand",
+    "hybrid_enriched"
+  ],
+  "dense": "ran",
+  "enriched": "ran",
+  "seconds": {
+    "tfidf": 6.382,
+    "bm25_default": 0.836,
+    "bm25": 0.706,
+    "ql_default": 0.891,
+    "ql": 0.779,
+    "bm25_rm3": 0.882,
+    "ql_rm3": 0.852,
+    "bm25_expand": 0.744,
+    "ql_expand": 0.744,
+    "dense": 3.156,
+    "hybrid": 0.04,
+    "tfidf_enriched": 6.515,
+    "bm25_enriched": 0.8,
+    "ql_enriched": 0.721,
+    "bm25_enriched_expand": 0.781,
+    "ql_enriched_expand": 0.751,
+    "hybrid_enriched": 0.035,
+    "bm25_rocchio_fb": 0.782
+  },
+  "feedback": {
+    "n_shown": 10,
+    "alpha": 1.0,
+    "beta": 0.75,
+    "gamma": 0.15,
+    "n_residual_queries": 59,
+    "label": "simulated accept/reject feedback from qrels"
+  }
+}

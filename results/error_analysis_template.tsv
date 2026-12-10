@@ -1,0 +1,21 @@
+qid	type	query	gold	acceptable	baseline	baseline_rank	baseline_top1	baseline_top1_desc	suggested_label	label	note	rank_tfidf	rank_bm25_default	rank_bm25	rank_ql_default	rank_ql	rank_bm25_rm3	rank_ql_rm3	rank_bm25_expand	rank_ql_expand	rank_dense	rank_hybrid	rank_tfidf_enriched	rank_bm25_enriched	rank_ql_enriched	rank_bm25_enriched_expand	rank_ql_enriched_expand	rank_hybrid_enriched
+q002	abbrev	HTN, well controlled on lisinopril	I10		bm25	-	L983	Eosinophilic cellulitis [Wells]	abbrev_lay	abbrev_lay		-	-	-	-	-	-	-	17	66	350	404	-	-	-	50	99	415
+q005	abbrev	COPD exac, increased sputum and wheezing	J441	J449	bm25	-	R062	Wheezing	abbrev_lay	abbrev_lay		-	-	-	-	-	-	-	1	1	5	10	14	5	2	1	1	2
+q007	abbrev	afib, rate controlled	I4891		bm25	-	R700	Elevated erythrocyte sedimentation rate	abbrev_lay	abbrev_lay		-	-	-	-	-	-	-	3	3	1	3	-	-	-	3	4	9
+q008	lay	high cholesterol, started statin	E785		bm25	-	E7870	Disorder of bile acid and cholesterol metabolism, unspecified	near_neighbor	near_neighbor		-	-	-	-	-	-	-	3	3	4	13	-	-	-	3	5	9
+q009	lay	heartburn and acid reflux, no esophagitis on scope	K219		bm25	3	P7883	Newborn esophageal reflux	abbrev_lay	abbrev_lay		6	2	3	2	2	3	2	2	2	1	1	3	1	1	3	2	1
+q010	abbrev	UTI, burning on urination	N390		bm25	-	R390	Extravasation of urine	abbrev_lay	abbrev_lay		-	-	-	-	-	-	-	2	2	36	71	-	26	25	2	3	9
+q011	lay	stroke, CT confirms ischemic infarct	I639		bm25	93	M6220	Nontraumatic ischemic infarction of muscle, unspecified site	abbrev_lay	abbrev_lay		38	102	93	102	102	51	54	2	26	7	3	68	1	1	13	7	1
+q015	lay	sinus infection x 5 days	J0190		bm25	-	H5311	Day blindness	abbrev_lay	abbrev_lay		-	-	-	-	-	-	-	7	18	4	22	8	10	13	8	7	3
+q016	lay	pink eye in both eyes	H1033	H10023	bm25	-	H543	Unqualified visual loss, both eyes	abbrev_lay	abbrev_lay		-	-	-	-	-	-	-	524	242	84	205	-	-	-	-	-	176
+q019	abbrev	AKI, creatinine up from baseline	N179		bm25	-	V734XXS	Person boarding or alighting from bus injured in collision with car, pick-up truck or van, sequela	abbrev_lay	abbrev_lay		-	-	-	-	-	-	-	2	3	1	1	-	-	-	3	1	2
+q021	paraphrase	feeling down most days, first episode of depression	F329	F32A	bm25	15	F3175	Bipolar disorder, in partial remission, most recent episode depressed	missing_detail	missing_detail		6	15	15	16	15	18	17	15	15	3	4	3	30	29	10	16	6
+q025	neighbor	right ear infection	H6691	H6690	bm25	86	H60391	Other infective otitis externa, right ear	abbrev_lay	abbrev_lay		403	123	86	847	96	32	23	1	1	9	20	-	281	357	7	4	25
+q028	neighbor	fractured right hip, femoral neck, first visit	S72001A	S72009A	bm25	323	M93001	Unspecified slipped upper femoral epiphysis (nontraumatic), right hip	missing_detail	missing_detail		253	211	323	317	263	-	-	323	263	1	2	78	24	42	38	44	1
+q029	neighbor	migraine, not intractable	G43909		bm25	27	G43B0	Ophthalmoplegic migraine, not intractable	near_neighbor	near_neighbor		7	27	27	27	27	27	27	27	27	1	6	6	9	6	20	18	2
+q069	paraphrase	gallstones on ultrasound, right upper abdominal pain after fatty meals, no gallbladder inflammation	K8020		bm25	172	R1010	Upper abdominal pain, unspecified	missing_detail	missing_detail		157	172	172	46	169	-	-	172	169	15	16	42	1	1	3	2	2
+q070	paraphrase	inflamed pancreas, lipase 900, epigastric pain going to the back	K8590	K8500	bm25	-	R1013	Epigastric pain	missing_detail	missing_detail		-	-	-	-	-	-	-	-	-	156	320	-	7	4	-	-	7
+q071	paraphrase	sigmoid diverticular inflammation on CT, no abscess or perforation, no bleeding	K5732	K5792	bm25	13	K5701	Diverticulitis of small intestine with perforation and abscess with bleeding	near_neighbor	near_neighbor		16	13	13	13	13	8	9	13	13	3	1	21	13	13	15	15	3
+q072	paraphrase	microcytic anemia, low ferritin, due to heavy menstrual bleeding	D500	D509	bm25	172	P581	Neonatal jaundice due to bleeding	missing_detail	missing_detail		196	181	172	161	188	71	77	172	188	1	16	12	3	2	67	87	1
+q096	neighbor	closed fx L distal radius after FOOSH, initial visit	S52502A	S52509A,S52532A	bm25	113	E7081	Aromatic L-amino acid decarboxylase deficiency	abbrev_lay	abbrev_lay		47	112	113	670	112	242	133	106	109	283	117	7	11	12	11	11	9
+q098	neighbor	R ankle sprain, inversion injury yesterday, first visit	S93401A	S93409A	bm25	23	N855	Inversion of uterus	missing_detail	missing_detail		14	23	23	23	23	19	34	23	23	1	1	92	20	22	74	56	1

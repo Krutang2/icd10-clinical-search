@@ -1,0 +1,81 @@
+qid	query	expanded	matched
+q002	HTN, well controlled on lisinopril	HTN, well controlled on lisinopril hypertension	htn
+q005	COPD exac, increased sputum and wheezing	COPD exac, increased sputum and wheezing chronic obstructive pulmonary disease exacerbation	copd; exac
+q006	NSTEMI, troponin elevated	NSTEMI, troponin elevated non-st elevation myocardial infarction	nstemi
+q007	afib, rate controlled	afib, rate controlled atrial fibrillation	afib
+q008	high cholesterol, started statin	high cholesterol, started statin hyperlipidemia	high cholesterol
+q009	heartburn and acid reflux, no esophagitis on scope	heartburn and acid reflux, no esophagitis on scope gastro-esophageal reflux disease	heartburn; acid reflux
+q010	UTI, burning on urination	UTI, burning on urination urinary tract infection	uti
+q011	stroke, CT confirms ischemic infarct	stroke, CT confirms ischemic infarct cerebral infarction	stroke
+q015	sinus infection x 5 days	sinus infection x 5 days sinusitis	sinus infection
+q016	pink eye in both eyes	pink eye in both eyes conjunctivitis	pink eye
+q017	low thyroid, on levothyroxine	low thyroid, on levothyroxine	
+q018	low blood count, unclear cause	low blood count, unclear cause	
+q019	AKI, creatinine up from baseline	AKI, creatinine up from baseline acute kidney failure	aki
+q021	feeling down most days, first episode of depression	feeling down most days, first episode of depression	
+q024	GERD	GERD gastro-esophageal reflux disease	gerd
+q025	right ear infection	right ear infection otitis media	ear infection
+q026	left knee osteoarthritis, primary	left knee osteoarthritis, primary	
+q027	cellulitis of the left lower leg	cellulitis of the left lower leg	
+q028	fractured right hip, femoral neck, first visit	fractured right hip, femoral neck, first visit	
+q029	migraine, not intractable	migraine, not intractable	
+q031	T2DM, A1c 9.4, sugars running 250s, poorly controlled on metformin	T2DM, A1c 9.4, sugars running 250s, poorly controlled on metformin type 2 diabetes mellitus	t2dm
+q035	RA flare, MCP swelling both hands, on MTX	RA flare, MCP swelling both hands, on MTX rheumatoid arthritis	ra
+q036	OA bilat hips, worse w/ walking, uses cane	OA bilat hips, worse w/ walking, uses cane osteoarthritis bilateral	oa; bilat
+q037	SOB on exertion x 2 wks, no CP, sats 97% RA	SOB on exertion x 2 wks, no CP, sats 97% RA shortness of breath dyspnea rheumatoid arthritis	sob; ra
+q038	CAP, RLL infiltrate on CXR, febrile, started ceftriaxone + azithro	CAP, RLL infiltrate on CXR, febrile, started ceftriaxone + azithro	
+q039	HA x 3 days, band-like, prob TTH, no aura, neuro exam nl	HA x 3 days, band-like, prob TTH, no aura, neuro exam nl	
+q040	GAD, worries all day, on sertraline 50	GAD, worries all day, on sertraline 50 generalized anxiety disorder	gad
+q042	ADHD combined type, adult, on adderall XR	ADHD combined type, adult, on adderall XR attention-deficit hyperactivity disorder	adhd
+q045	CKD3b, baseline Cr 2.1, eGFR 38	CKD3b, baseline Cr 2.1, eGFR 38	
+q046	chronic HFrEF, EF 25%, on entresto + coreg	chronic HFrEF, EF 25%, on entresto + coreg systolic heart failure	hfref
+q047	TIA, L arm weakness resolved in 20 min, MRI neg	TIA, L arm weakness resolved in 20 min, MRI neg transient cerebral ischemic attack	tia
+q048	AAA 4.2 cm on US, infrarenal, no rupture	AAA 4.2 cm on US, infrarenal, no rupture abdominal aortic aneurysm	aaa
+q049	URI x 4 days, rhinorrhea, low grade temp, lungs clear	URI x 4 days, rhinorrhea, low grade temp, lungs clear acute upper respiratory infection	uri
+q051	pt says her sugar dropped, shaky and sweaty, not diabetic, glucose 52	pt says her sugar dropped, shaky and sweaty, not diabetic, glucose 52	
+q052	bladder infection, burning when peeing, no blood	bladder infection, burning when peeing, no blood cystitis	bladder infection
+q053	stomach bug, throwing up and diarrhea x 2 days, sick contacts at daycare	stomach bug, throwing up and diarrhea x 2 days, sick contacts at daycare vomiting	throwing up
+q055	ringing in both ears for months, worse at night	ringing in both ears for months, worse at night	
+q056	shingles, painful blistering rash L side of chest	shingles, painful blistering rash L side of chest zoster herpes zoster	shingles
+q058	room spinning when she rolls over in bed, lasts < 1 min	room spinning when she rolls over in bed, lasts < 1 min	
+q059	cold sore on upper lip, tingling first	cold sore on upper lip, tingling first herpesviral vesicular dermatitis	cold sore
+q061	heart racing and skipping beats on and off x 1 wk	heart racing and skipping beats on and off x 1 wk	
+q062	chest cold, coughing up yellow phlegm x 1 wk, no fever	chest cold, coughing up yellow phlegm x 1 wk, no fever	
+q064	can't fall asleep most nights, up til 3am	can't fall asleep most nights, up til 3am	
+q065	belly button bulge when he coughs, pushes back in	belly button bulge when he coughs, pushes back in	
+q066	piles, bright red blood on tissue when wiping	piles, bright red blood on tissue when wiping	
+q067	leaks urine when she coughs or sneezes	leaks urine when she coughs or sneezes	
+q069	gallstones on ultrasound, right upper abdominal pain after fatty meals, no gallbladder inflammation	gallstones on ultrasound, right upper abdominal pain after fatty meals, no gallbladder inflammation	
+q070	inflamed pancreas, lipase 900, epigastric pain going to the back	inflamed pancreas, lipase 900, epigastric pain going to the back	
+q071	sigmoid diverticular inflammation on CT, no abscess or perforation, no bleeding	sigmoid diverticular inflammation on CT, no abscess or perforation, no bleeding	
+q072	microcytic anemia, low ferritin, due to heavy menstrual bleeding	microcytic anemia, low ferritin, due to heavy menstrual bleeding	
+q075	seizure disorder, well controlled on levetiracetam, last event a year ago	seizure disorder, well controlled on levetiracetam, last event a year ago	
+q078	raised eye pressure both eyes, optic nerves look healthy, no visual field loss	raised eye pressure both eyes, optic nerves look healthy, no visual field loss	
+q079	psoriasis plaques on elbows and knees, silvery scale	psoriasis plaques on elbows and knees, silvery scale	
+q080	acne with comedones and pustules on face and upper back	acne with comedones and pustules on face and upper back	
+q081	allergic rhinitis triggered by pollen each spring, sneezing, itchy eyes	allergic rhinitis triggered by pollen each spring, sneezing, itchy eyes pruritus	itchy
+q082	persistent asthma of moderate severity, well controlled on inhaled steroid	persistent asthma of moderate severity, well controlled on inhaled steroid	
+q083	solitary thyroid nodule on ultrasound, TSH normal	solitary thyroid nodule on ultrasound, TSH normal	
+q084	febrile, blood cultures grow E. coli, meets sepsis criteria	febrile, blood cultures grow E. coli, meets sepsis criteria	
+q086	chronic hepatitis C infection, detectable viral load, no cirrhosis	chronic hepatitis C infection, detectable viral load, no cirrhosis	
+q087	fatty infiltration of the liver on ultrasound, does not drink alcohol	fatty infiltration of the liver on ultrasound, does not drink alcohol	
+q088	constipation for weeks, hard stools, straining	constipation for weeks, hard stools, straining	
+q091	temp 101.4 x 2 days, no source found on exam	temp 101.4 x 2 days, no source found on exam	
+q092	nerve-type hearing loss in both ears on audiogram	nerve-type hearing loss in both ears on audiogram	
+q093	chronic maxillary sinus inflammation > 12 wks, facial pressure	chronic maxillary sinus inflammation > 12 wks, facial pressure	
+q095	schizophrenia, paranoid type, persecutory delusions, on risperidone	schizophrenia, paranoid type, persecutory delusions, on risperidone	
+q096	closed fx L distal radius after FOOSH, initial visit	closed fx L distal radius after FOOSH, initial visit fracture	fx
+q098	R ankle sprain, inversion injury yesterday, first visit	R ankle sprain, inversion injury yesterday, first visit	
+q099	dog bite to L hand, puncture wounds, initial eval	dog bite to L hand, puncture wounds, initial eval bitten by dog	dog bite
+q100	lac R index finger from kitchen knife, nail intact, first visit	lac R index finger from kitchen knife, nail intact, first visit laceration	lac
+q101	type 1 diabetic in DKA, alert, no coma	type 1 diabetic in DKA, alert, no coma diabetic ketoacidosis	dka
+q102	type 2 diabetic, numbness and burning both feet, peripheral neuropathy	type 2 diabetic, numbness and burning both feet, peripheral neuropathy	
+q104	STEMI in inferior leads, RCA occlusion on cath	STEMI in inferior leads, RCA occlusion on cath st elevation myocardial infarction	stemi
+q106	34 wks pregnant, new high BP, no protein in urine, BP normal before pregnancy	34 wks pregnant, new high BP, no protein in urine, BP normal before pregnancy pregnancy	pregnant
+q107	UTI at 20 wks gestation, dysuria, urine cx positive	UTI at 20 wks gestation, dysuria, urine cx positive urinary tract infection	uti
+q109	acute R medial meniscus tear, twisted knee playing soccer, first eval	acute R medial meniscus tear, twisted knee playing soccer, first eval	
+q110	L ear fluid behind TM, acute serous OM, first episode	L ear fluid behind TM, acute serous OM, first episode	
+q111	cellulitis R forearm, red, warm, tender	cellulitis R forearm, red, warm, tender	
+q113	chronic pancreatitis from years of heavy drinking	chronic pancreatitis from years of heavy drinking	
+q115	seen for stiffness from old L tibial shaft fx, healed, sequela visit	seen for stiffness from old L tibial shaft fx, healed, sequela visit fracture	fx
+q117	migraine w/ visual aura, not responding to triptans, no status	migraine w/ visual aura, not responding to triptans, no status	

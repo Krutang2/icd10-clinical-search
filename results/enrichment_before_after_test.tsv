@@ -1,0 +1,43 @@
+before	after	metric	before_mean	after_mean	change	t_p	wilcoxon_p	n	marker
+tfidf	tfidf_enriched	P@5	0.0450	0.0425	-0.0025	0.7412	0.7389	80	
+tfidf	tfidf_enriched	MAP	0.1552	0.1537	-0.0014	0.9556	0.6120	80	
+tfidf	tfidf_enriched	nDCG@10	0.1856	0.1715	-0.0141	0.5511	0.6571	80	
+tfidf	tfidf_enriched	MRR	0.1552	0.1537	-0.0014	0.9556	0.6120	80	
+tfidf	tfidf_enriched	R@20	0.3375	0.3875	0.0500	0.2879	0.2850	80	
+tfidf	tfidf_enriched	Acc@1	0.0875	0.0875	0.0000	1.0000	1.0000	80	
+tfidf	tfidf_enriched	CatAcc@1	0.3000	0.2250	-0.0750	0.0573	0.0578	80	
+bm25	bm25_enriched	P@5	0.0500	0.0750	0.0250	0.0067	0.0075	80	*†
+bm25	bm25_enriched	MAP	0.1941	0.2845	0.0904	0.0157	0.0058	80	*†
+bm25	bm25_enriched	nDCG@10	0.1933	0.3040	0.1106	0.0011	0.0013	80	*†
+bm25	bm25_enriched	MRR	0.1941	0.2845	0.0904	0.0157	0.0058	80	*†
+bm25	bm25_enriched	R@20	0.3000	0.5125	0.2125	0.0000	0.0001	80	*†
+bm25	bm25_enriched	Acc@1	0.1375	0.2000	0.0625	0.1669	0.1655	80	
+bm25	bm25_enriched	CatAcc@1	0.2750	0.3875	0.1125	0.0381	0.0389	80	*†
+ql	ql_enriched	P@5	0.0500	0.0750	0.0250	0.0067	0.0075	80	*†
+ql	ql_enriched	MAP	0.1988	0.2946	0.0957	0.0106	0.0025	80	*†
+ql	ql_enriched	nDCG@10	0.1987	0.3131	0.1144	0.0006	0.0008	80	*†
+ql	ql_enriched	MRR	0.1988	0.2946	0.0957	0.0106	0.0025	80	*†
+ql	ql_enriched	R@20	0.3125	0.5125	0.2000	0.0001	0.0002	80	*†
+ql	ql_enriched	Acc@1	0.1375	0.2000	0.0625	0.1669	0.1655	80	
+ql	ql_enriched	CatAcc@1	0.3000	0.3750	0.0750	0.1345	0.1336	80	
+bm25_expand	bm25_enriched_expand	P@5	0.0900	0.0875	-0.0025	0.7080	0.7055	80	
+bm25_expand	bm25_enriched_expand	MAP	0.3717	0.3537	-0.0180	0.4605	0.4506	80	
+bm25_expand	bm25_enriched_expand	nDCG@10	0.3749	0.3687	-0.0061	0.7966	0.7063	80	
+bm25_expand	bm25_enriched_expand	MRR	0.3717	0.3537	-0.0180	0.4605	0.4506	80	
+bm25_expand	bm25_enriched_expand	R@20	0.5625	0.6125	0.0500	0.1586	0.1573	80	
+bm25_expand	bm25_enriched_expand	Acc@1	0.2750	0.2625	-0.0125	0.6576	0.6547	80	
+bm25_expand	bm25_enriched_expand	CatAcc@1	0.5125	0.5000	-0.0125	0.7412	0.7389	80	
+ql_expand	ql_enriched_expand	P@5	0.0850	0.0925	0.0075	0.0832	0.0833	80	
+ql_expand	ql_enriched_expand	MAP	0.3446	0.3536	0.0090	0.7418	1.0000	80	
+ql_expand	ql_enriched_expand	nDCG@10	0.3452	0.3700	0.0248	0.2818	0.5088	80	
+ql_expand	ql_enriched_expand	MRR	0.3446	0.3536	0.0090	0.7418	1.0000	80	
+ql_expand	ql_enriched_expand	R@20	0.5375	0.6125	0.0750	0.0330	0.0339	80	*†
+ql_expand	ql_enriched_expand	Acc@1	0.2500	0.2500	0.0000	1.0000	1.0000	80	
+ql_expand	ql_enriched_expand	CatAcc@1	0.4875	0.4875	0.0000	1.0000	1.0000	80	
+hybrid	hybrid_enriched	P@5	0.0850	0.1075	0.0225	0.0192	0.0201	80	*†
+hybrid	hybrid_enriched	MAP	0.3495	0.4218	0.0723	0.0257	0.0031	80	*†
+hybrid	hybrid_enriched	nDCG@10	0.3382	0.4261	0.0879	0.0019	0.0029	80	*†
+hybrid	hybrid_enriched	MRR	0.3495	0.4218	0.0723	0.0257	0.0031	80	*†
+hybrid	hybrid_enriched	R@20	0.6500	0.7500	0.1000	0.0316	0.0325	80	*†
+hybrid	hybrid_enriched	Acc@1	0.2750	0.3125	0.0375	0.3690	0.3657	80	
+hybrid	hybrid_enriched	CatAcc@1	0.4500	0.5500	0.1000	0.0105	0.0114	80	*†

@@ -1,0 +1,97 @@
+{
+  "tuned_on": "dev",
+  "n_queries": 40,
+  "objective": "nDCG@10",
+  "bm25": {
+    "k1": 0.9,
+    "b": 1.0
+  },
+  "ql": {
+    "mu": 5.0
+  },
+  "bm25_rm3": {
+    "k1": 0.9,
+    "b": 1.0,
+    "fb_docs": 10,
+    "fb_terms": 5,
+    "original_query_weight": 0.7
+  },
+  "ql_rm3": {
+    "mu": 5.0,
+    "fb_docs": 5,
+    "fb_terms": 5,
+    "original_query_weight": 0.7
+  },
+  "dev_scores": {
+    "tfidf": {
+      "nDCG@10": 0.1943904406022623,
+      "MRR": 0.16500260589039015
+    },
+    "bm25_default": {
+      "nDCG@10": 0.20035262792535075,
+      "MRR": 0.20920243317212725
+    },
+    "bm25": {
+      "nDCG@10": 0.22363956449064895,
+      "MRR": 0.21548036430681541
+    },
+    "ql_default": {
+      "nDCG@10": 0.1631283010264977,
+      "MRR": 0.15438514533027808
+    },
+    "ql": {
+      "nDCG@10": 0.20823924984499395,
+      "MRR": 0.20999068102391433
+    },
+    "bm25_rm3": {
+      "nDCG@10": 0.2087013405770258,
+      "MRR": 0.20434525740184645
+    },
+    "ql_rm3": {
+      "nDCG@10": 0.21608796855469423,
+      "MRR": 0.19740667311665555
+    },
+    "tfidf_enriched": {
+      "nDCG@10": 0.23071754721350413,
+      "MRR": 0.16411332700204287
+    },
+    "bm25_enriched": {
+      "nDCG@10": 0.37705944607742176,
+      "MRR": 0.3913380448774855
+    },
+    "ql_enriched": {
+      "nDCG@10": 0.36097481934204334,
+      "MRR": 0.3720561553823565
+    },
+    "bm25_enriched_expand": {
+      "nDCG@10": 0.5549123401746526,
+      "MRR": 0.4942065884544495
+    },
+    "ql_enriched_expand": {
+      "nDCG@10": 0.5284340525985944,
+      "MRR": 0.47311196820704
+    }
+  },
+  "best_tier1": "bm25",
+  "tfidf_enriched": {
+    "variant": "tabular"
+  },
+  "bm25_enriched": {
+    "variant": "full",
+    "k1": 0.3,
+    "b": 0.4
+  },
+  "ql_enriched": {
+    "variant": "full",
+    "mu": 25.0
+  },
+  "bm25_enriched_expand": {
+    "variant": "tabular",
+    "k1": 0.6,
+    "b": 1.0
+  },
+  "ql_enriched_expand": {
+    "variant": "tabular",
+    "mu": 5.0
+  }
+}
