@@ -7,7 +7,7 @@ The goal of this project was to build a search engine for ICD-10-CM codes that w
 
 Each of the 74,719 billable FY2026 ICD-10-CM codes is treated as one document containing the code and its description. We compare the retrieval methods using 120 note-style queries that include abbreviations, lay terms, paraphrases and similar codes that are easy to mix up.
 
-Tutorial video: @Sahil replace with vid link
+Tutorial video: https://mediaspace.illinois.edu/media/t/1_lo8urbgd
 
 ## Setup
 
