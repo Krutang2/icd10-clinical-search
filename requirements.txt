@@ -1,0 +1,5 @@
+pyserini==2.4.0 #needs java 21, set JAVA_HOME first
+numpy==2.5.3
+scipy==1.18.1
+pytest==9.2.0
+ir_measures==0.4.3 #only the tests use it, to double check our metrics
